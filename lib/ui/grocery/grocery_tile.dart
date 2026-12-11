@@ -22,6 +22,7 @@ class GroceryTile extends StatelessWidget {
         title: Text(grocery.name),
 
         // TODO Task 1.2 : display the grocery quantity
+        trailing: Text(grocery.quantity.toString()),
       ),
     );
   }
