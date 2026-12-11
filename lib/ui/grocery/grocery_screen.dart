@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_project/models/grocery.dart';
 import 'package:grocery_project/service/grocery_service.dart';
+import 'package:grocery_project/ui/grocery/grocery_form.dart';
 import 'package:grocery_project/ui/grocery/grocery_tile.dart';
 
 class GroceryScreen extends StatefulWidget {
@@ -18,6 +19,7 @@ class _GroceryScreenState extends State<GroceryScreen> {
   void onCreateGrocery() {
     // TODO Task 1.3 : open the GroceryForm in a modal bottom sheet
 
+    showModalBottomSheet(context: context, builder: (ctx) => GroceryForm());
     // TODO Part 3 : get the created grocery,
     //   add it using the grocery service and refresh the screen
   }
